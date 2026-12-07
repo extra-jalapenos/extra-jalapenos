@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **anything that remotely requires creative thinking!**
 
-- ⚡ Fun fact **If I'm not code-wrangling, I write novels (for fun. Or therapy?)**
+- ⚡ Fun fact **If I'm not code-wrangling, I write novels (for fun)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
