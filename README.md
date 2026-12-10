@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on GOOD SOUP, a meal planner.
 
-- 🌱 I’m currently learning **Visualizations in Power BI with d3 for data visualisations 📊📈**
+- 🌱 I’m currently learning **AI modeling @ neuefische 🐟**
 
 - 💬 Ask me about **anything that remotely requires creative thinking!**
 
